@@ -4,11 +4,12 @@ import (
 	"os"
 	"strconv"
 	"time"
-	"uuid"
 	"github.com/0xaliez/learning-go/url-shortener/database"
 	"github.com/0xaliez/learning-go/url-shortener/helpers"
 	"github.com/go-redis/redis/v8"
 	"github.com/gofiber/fiber/v2"
+	"github.com/asaskevich/govalidator"
+	"github.com/google/uuid"
 )
 
 type request struct {

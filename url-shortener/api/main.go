@@ -4,10 +4,11 @@ import (
 	"fmt"
 	"log"
 	"os"
-
 	"github.com/gofiber/fiber/v2"
 	"github.com/gofiber/fiber/v2/middleware/logger"
 	"github.com/joho/godotenv"
+	"github.com/0xaliez/learning-go/url-shortener/routes"
+
 )
 
 func setupRoutes(app *fiber.App) {
